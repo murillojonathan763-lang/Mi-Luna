@@ -54,8 +54,8 @@ for (let i = 0; i < 700; i++) {
 const t = Math.random() * Math.PI * 2;
 heartParticles.push({
 x: 16 * Math.pow(Math.sin(t), 3),
-y: -(13 * Math.cos(t) - 5 * Math.cos(2t)
-- 2 * Math.cos(3t) - Math.cos(4*t)),
+y: -(13 * Math.cos(t) - 5 * Math.cos(2 * t)
+- 2 * Math.cos(3 * t) - Math.cos(4 * t)),
 size: Math.random() * 1.8 + .4,
 alpha: Math.random()
 });

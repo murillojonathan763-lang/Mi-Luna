@@ -168,7 +168,7 @@ animation: photoFloat 4s ease-in-out infinite alternate;
 .photo img {
 width: 100%;
 height: 100%;
-object-fit: cover;
+object-fit: contain;
 }
 
 .photo1 { top: 38%; left: 5%; }
@@ -272,7 +272,7 @@ to { opacity: .4; }
     display: block;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
   }
 
   .dedication {
